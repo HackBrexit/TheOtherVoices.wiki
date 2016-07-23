@@ -1,4 +1,6 @@
-Welcome to the The Other Voices wiki!
+#Welcome to the The Other Voices wiki!
+
+##Background
 
 Our idea is to build a lightweight platform for people to share personal stories as a way to combat apathy towards campaigns, campaign issues, and politics in general.
 
@@ -8,6 +10,6 @@ The library of stories would be used to present a coherent message and build a p
 
 A step further would be that other campaigning sites/organisations can use The Other Voices as a resource to supplement their own campaigns, and/or for campaigners to use it as a platform to share their causes and build support for them.
 
-MVP
+##MVP
 
 Our MVP would be a simple site where someone can add a story via uploading/linking a video/pictures, and writing their story.
