@@ -1,6 +1,0 @@
-![](blob:https://drive.google.com/3db0633a-32c9-46fb-aa51-8eee66ecd04e)
-![](blob:https://drive.google.com/f177faed-1cf6-4ce1-b325-413e7d517d6e)
-![](blob:https://drive.google.com/69aacb39-0740-414d-a27e-751ae180b821)
-![](blob:https://drive.google.com/25352d42-bc3d-47e5-b370-b4be3b16b0aa)
-![](blob:https://drive.google.com/5950cbbb-9dee-4022-a693-f9516537247c)
-![](blob:https://drive.google.com/ba2bf712-f3f9-4aca-be67-d17d535fa05f)
